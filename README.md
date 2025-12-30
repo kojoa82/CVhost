@@ -1,4 +1,4 @@
-# CVhost
+# CV host
 Welcome! This is my first hands-on project using Microsoft Azure. After earning my **AZ-900 (Azure Fundamentals)** and **AI-900 (AI Fundamentals)** certifications, I wanted to prove I could build real infrastructure in the cloud.
 
 ## 🚀 Project Overview
